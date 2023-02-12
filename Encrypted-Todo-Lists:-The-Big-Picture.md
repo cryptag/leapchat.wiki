@@ -29,6 +29,8 @@ Note that the user's cursor is thrown into the new input field upon task complet
 
 But we do want everything else: a check box to mark a task as complete (that sprays confetti when clicked! :tada:), task title, assignee picker (1 person max, and that autocompletes), overflow `...` menu (only option in there: `Delete Task`), input field for creating a new task, and a `Create` button that can be clicked to create a task.
 
+Users should be able to drag and drop tasks (1) within a list and (2) between lists.
+
 
 ## User Stories
 
