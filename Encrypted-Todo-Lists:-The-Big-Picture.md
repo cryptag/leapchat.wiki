@@ -41,3 +41,5 @@ TODO(@elimisteve)
 ## Questions
 
 1. Should todo lists themselves be assignable (not just tasks)? Putting one PM-type person in charge of getting that batch of work done specified in that todo list makes some sense... May be unnecessary, though, and just add complexity to the UI.
+
+2. Should we let users delete entire task lists? I believe so; once they're all complete, why keep them around?
