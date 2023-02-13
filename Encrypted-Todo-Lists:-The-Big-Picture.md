@@ -35,3 +35,9 @@ Users should be able to drag and drop tasks (1) within a list and (2) between li
 ## User Stories
 
 TODO(@elimisteve)
+
+
+
+## Questions
+
+1. Should todo lists themselves be assignable (not just tasks)? Putting one PM-type person in charge of getting that batch of work done specified in that todo list makes some sense... May be unnecessary, though, and just add complexity to the UI.
