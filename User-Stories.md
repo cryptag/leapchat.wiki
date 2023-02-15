@@ -39,8 +39,6 @@ As a user, I can assign or unassign any task to or from any other user.
 
 ## REJECTED
 
-Potentially true user stories, depending on whether we decide to build the corresponding features or not:
-
 ~~As a user, I can request that a chat room is purged of all its messages. This purge will not be executed until enough other non-admins in the room second the request.~~
 
 - Considering the case where a purge would be essential, but all admins are indisposed. Require a quorum from non-admins?
@@ -48,6 +46,8 @@ Potentially true user stories, depending on whether we decide to build the corre
 - Let's think about this some more. For now let's assume that at least 1 admin will be around and that they can delete all the messages as needed
 
 ## Thoughts / Maybes
+
+Potentially true user stories, depending on whether we decide to build the corresponding features or not:
 
 - Ah, maybe each user can delete all of the messages _that they sent!_ That seems really fair... though then the database would have to know who sent which messages, which is not great. Hmm...
 
