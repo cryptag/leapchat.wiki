@@ -1,12 +1,12 @@
 This page aims to establish the concepts that need to be presented to the user in the LeapChat interface, and their hierarchy in relation to each other.
 
-# Settings (User / Device)
-# Chats / Rooms
+# User Settings
+# Chats
 # Projects
-## Settings (per Project)
+## Project Settings
 ## Users
 ## Goals / Tasks
-## Chats / Rooms
+## Rooms
 ### Users
-### Settings (per Room)
+### Room Settings
 # Identities
