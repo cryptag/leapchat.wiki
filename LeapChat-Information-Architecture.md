@@ -2,11 +2,11 @@ This page aims to establish the concepts that need to be presented to the user i
 
 # Settings (User / Device)
 # Chats / Rooms
-# Projects (?)
+# Projects
 ## Settings (per Project)
 ## Users
-## Chats / Rooms
 ## Goals / Tasks
+## Chats / Rooms
 ### Users
 ### Settings (per Room)
 # Identities
