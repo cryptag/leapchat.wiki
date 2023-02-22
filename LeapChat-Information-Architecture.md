@@ -2,11 +2,10 @@ This page aims to establish the concepts that need to be presented to the user i
 
 # User Settings
 # Chats (1:1)
-# Rooms (1:N)
 # Projects
 ## Project Settings
 ## Members
-## Rooms
+## Rooms (Chats 1:N)
 ## Goals
 ### Rooms
 ### Tasks
