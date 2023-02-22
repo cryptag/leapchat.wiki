@@ -17,6 +17,7 @@ This page aims to establish the concepts that need to be presented to the user i
 #### Rooms
 ##### Messages
 ###### Files
+#### Files
 ## Rooms
 ### Users
 ### Room Settings
