@@ -6,10 +6,16 @@ This page aims to establish the concepts that need to be presented to the user i
 ## Project Settings
 ## Members
 ## Rooms (Chats 1:N)
+### Messages
+#### Files
 ## Goals
 ### Rooms
+#### Messages
+##### Files
 ### Tasks
 #### Rooms
+##### Messages
+###### Files
 ## Rooms
 ### Users
 ### Room Settings
